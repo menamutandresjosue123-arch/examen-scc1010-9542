@@ -1,0 +1,10 @@
+INVENTARIO DE DATOS DE ENTRADA
+====================================
+Archivo: datos/temperatura_superficie.csv
+Tamaño en bytes: 8508 bytes
+Dimensiones de la matriz: 21 filas x 21 columnas (441 puntos)
+Unidades de medición: Grados Celsius (°C)
+Rango de valores: Mínimo = 7.05 °C, Máximo = 38.50 °C (en P=(10,8))
+Valores faltantes (NaN): 0
+Punto máximo P = (Px, Py) = (10, 8) con valor = 38.50 °C
+Coordenadas de la rejilla: X de 0.0 a 20.0 km, Y de 0.0 a 16.0 km
