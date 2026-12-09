@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+  <div id="sankey" style="width:700px; height:450px;"></div>
+  <script>
+    var data = [{
+      type: "sankey",
+      orientation: "h",
+      node: {
+        pad: 15,
+        thickness: 20,
+        line: { color: "black", width: 0.5 },
+        label: ["Matriz Total (441 pts)", "Clase 1 (7.1-11.2°C)", "Clase 2 (11.2-12.3°C)", "Clase 3 (12.3-14.4°C)", "Clase 4 (14.4-18.2°C)", "Clase 5 (18.2-38.5°C)"],
+        color: ["#1f77b4", "#440154", "#3b528b", "#21908d", "#5dc863", "#fde725"]
+      },
+      link: {
+        source: [0, 0, 0, 0, 0],
+        target: [1, 2, 3, 4, 5],
+        value: [88, 88, 88, 88, 89]
+      }
+    }];
+    Plotly.newPlot('sankey', data, {title: "Síntesis de Flujo de Datos por Clases (Tarjeta 11)"});
+  </script>
+</body>
+</html>
